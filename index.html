@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Test Drive Workwear — Pursue the test drive</title>
+  <meta name="description" content="Test Drive is workwear built for the self-starter. Heavyweight tees designed for repair, maintenance, and modification — every phase of the build." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="ticker" role="region" aria-label="Announcement">
+    <div class="ticker-track">
+      <span>Pursue the test drive</span><span aria-hidden="true">•</span>
+      <span>Heavyweight tee — drop 001</span><span aria-hidden="true">•</span>
+      <span>Free shipping on first orders</span><span aria-hidden="true">•</span>
+      <span>Designed in New England</span><span aria-hidden="true">•</span>
+      <span>Pursue the test drive</span><span aria-hidden="true">•</span>
+      <span>Heavyweight tee — drop 001</span><span aria-hidden="true">•</span>
+      <span>Free shipping on first orders</span><span aria-hidden="true">•</span>
+      <span>Designed in New England</span><span aria-hidden="true">•</span>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="#top" aria-label="Test Drive home">
+      <img src="assets/logo-composite.png" alt="Test Drive" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#mission">Mission</a>
+      <a href="#product">Shop</a>
+      <a href="#brand">Brand</a>
+      <a href="#drops">Drops</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn-icon" aria-label="Cart" id="cartBtn">
+        <span class="cart-count" id="cartCount">0</span>
+        Cart
+      </button>
+      <button class="nav-toggle" aria-label="Menu" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-stripes" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Drop 001 · 2026</p>
+      <h1>
+        <span class="hero-line">Pursue the</span>
+        <span class="hero-line accent">test drive.</span>
+      </h1>
+      <p class="hero-sub">Workwear built for the self-starter — the up-and-coming automotive enthusiast who embraces the challenge, the complexity, and the DIY mentality of the craft.</p>
+      <div class="hero-cta">
+        <a href="#product" class="btn btn-primary">Shop the tee</a>
+        <a href="#mission" class="btn btn-ghost">Read the mission</a>
+      </div>
+      <dl class="hero-stats" aria-label="Product highlights">
+        <div><dt>Weight</dt><dd>6.0 oz/yd²</dd></div>
+        <div><dt>Fabric</dt><dd>100% cotton</dd></div>
+        <div><dt>Print</dt><dd>Screen, 100+ wash</dd></div>
+        <div><dt>Made for</dt><dd>Repair · Mod · Maintenance</dd></div>
+      </dl>
+    </div>
+    <div class="hero-mark" aria-hidden="true">
+      <img src="assets/logo-mark.png" alt="" />
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="mission" id="mission">
+    <div class="container split">
+      <div class="split-side">
+        <p class="section-tag">01 · Mission</p>
+        <h2>Built for every phase.</h2>
+      </div>
+      <div class="split-side">
+        <p class="lede">Whatever the project — repair, maintenance, or modification — Test Drive is designed for every phase. Our curated selection is physically built to withstand your effort, and visually reflects your energy and dedication to the hobby.</p>
+        <p>We back your trial and error, allowing you to pursue the ultimate reward: <strong>the test drive.</strong></p>
+        <ul class="pillars">
+          <li><span>Durability</span> — heavyweight cotton construction with reinforced side seams.</li>
+          <li><span>Mobility</span> — drop-shoulder, boxy fit that doesn't fight you under the hood.</li>
+          <li><span>Identity</span> — a quiet front mark for the shop, a louder back graphic for the road.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product -->
+  <section class="product" id="product">
+    <div class="container">
+      <p class="section-tag">02 · Drop 001</p>
+      <h2 class="product-h">Heavyweight Street Tee — White</h2>
+
+      <div class="product-grid">
+        <div class="product-gallery">
+          <div class="product-shot main" id="mainShot">
+            <img src="assets/tshirt-front.png" alt="Test Drive heavyweight tee, front" id="mainImg" />
+            <div class="shot-tag" id="shotTag">Front</div>
+          </div>
+          <div class="product-thumbs">
+            <button class="thumb is-active" data-src="assets/tshirt-front.png" data-tag="Front" aria-label="Front view">
+              <img src="assets/tshirt-front.png" alt="" />
+            </button>
+            <button class="thumb" data-src="assets/tshirt-back.png" data-tag="Back" aria-label="Back view">
+              <img src="assets/tshirt-back.png" alt="" />
+            </button>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <p class="price">$24.99 <span>USD</span></p>
+          <p class="product-desc">A 6.0 oz/yd² heavyweight tee built on the Bella+Canvas 3010C. 100% combed and ring-spun cotton, smooth and receptive to graphic printing, with a drop-shoulder boxy fit and reinforced side seams. The composite mark sits quiet on the chest — energy lines run loud across the back.</p>
+
+          <div class="picker">
+            <p class="picker-label">Size</p>
+            <div class="size-row" role="radiogroup" aria-label="Size">
+              <button class="size" data-size="S">S</button>
+              <button class="size is-active" data-size="M">M</button>
+              <button class="size" data-size="L">L</button>
+              <button class="size" data-size="XL">XL</button>
+            </div>
+          </div>
+
+          <div class="picker">
+            <p class="picker-label">Quantity</p>
+            <div class="qty">
+              <button id="qtyMinus" aria-label="Decrease">–</button>
+              <span id="qtyVal">1</span>
+              <button id="qtyPlus" aria-label="Increase">+</button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" id="addToCart">Add to cart — $24.99</button>
+          <p class="ship-note">Ships in 7–10 days from North Attleboro, MA · Free returns within 14 days</p>
+
+          <details class="spec">
+            <summary>Specs &amp; care</summary>
+            <ul>
+              <li><strong>Weight:</strong> 6.0 oz/yd² (mid-heavyweight)</li>
+              <li><strong>Fabric:</strong> 100% combed, ring-spun cotton</li>
+              <li><strong>Fit:</strong> Drop shoulder, boxy</li>
+              <li><strong>Construction:</strong> Side-seam reinforced</li>
+              <li><strong>Print:</strong> Screen printed in Swansea, MA · rated 100+ wash cycles</li>
+              <li><strong>Care:</strong> Cold wash, tumble dry low, do not iron over print</li>
+            </ul>
+          </details>
+
+          <details class="spec">
+            <summary>Sourcing</summary>
+            <p>Blanks sourced through Wordans · cut and printed by Mad Max Shirt Company · finished and shipped from the Test Drive garage in North Attleboro.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand story -->
+  <section class="brand" id="brand">
+    <div class="container split">
+      <div class="split-side">
+        <p class="section-tag">03 · Brand</p>
+        <h2>Soft corners. Hard edges.</h2>
+      </div>
+      <div class="split-side">
+        <p class="lede">The mark recreates the "T" and "D" of Test Drive in custom letterforms. Soft corners meet abrupt hard edges — a contrasting flow from left to right that mirrors the dynamism of the self-starter. The strokes can also read as a race course, a timed route.</p>
+        <p>A triangle forms in the negative space between the "T" and "D" — stability and strength, the two qualities that underpin physical labor. The bright red "d" delivers the focal point: a burst of energy held in balance by the neutral black wordmark beneath.</p>
+        <div class="palette">
+          <div class="swatch" style="background:#0a0a0a"><span>Neutral Black</span></div>
+          <div class="swatch" style="background:#DA291C"><span>1788 C</span></div>
+          <div class="swatch swatch-light"><span>Pure White</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drops / Alt offerings -->
+  <section class="drops" id="drops">
+    <div class="container">
+      <p class="section-tag">04 · In the pipeline</p>
+      <h2 class="drops-h">What's coming next.</h2>
+      <p class="drops-sub">Future drops expand the line with seasonal designs — referencing iconic vehicles, kept trademark and copyright compliant. Some will be limited runs.</p>
+
+      <div class="drops-grid">
+        <article class="drop drop-feature">
+          <div class="drop-img"><img src="assets/alt-1983-poster.png" alt="1983 design poster" /></div>
+          <div class="drop-meta">
+            <h3>1983</h3>
+            <p>Embodying analog driving purity — compact, rounded, purposeful. Forging the bond between cockpit and machine.</p>
+            <span class="drop-tag">Coming soon</span>
+          </div>
+        </article>
+
+        <article class="drop">
+          <div class="drop-img"><img src="assets/alt-watching-tee.png" alt="Always Watching tee" /></div>
+          <div class="drop-meta">
+            <h3>Always Watching</h3>
+            <p>A nighttime expression — graphic-led, monochrome with red signal accents.</p>
+            <span class="drop-tag">Coming soon</span>
+          </div>
+        </article>
+
+        <article class="drop">
+          <div class="drop-img"><img src="assets/alt-1967-poster.png" alt="1967 design poster" /></div>
+          <div class="drop-meta">
+            <h3>1967</h3>
+            <p>An archive entry — a tribute to a defining year on the line.</p>
+            <span class="drop-tag">Concept</span>
+          </div>
+        </article>
+
+        <article class="drop drop-text">
+          <div class="drop-meta">
+            <h3>More in the pipeline</h3>
+            <p>Seasonal designs referencing iconic vehicles. Trademark-compliant. Limited runs. Subscribe below to see them first.</p>
+            <a href="#contact" class="drop-tag drop-tag-btn">Get notified →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter / Contact -->
+  <section class="signup" id="contact">
+    <div class="container signup-inner">
+      <div>
+        <p class="section-tag light">05 · Stay in the loop</p>
+        <h2>Get notified when 002 drops.</h2>
+        <p class="signup-sub">No spam. Just early access, restock alerts, and the occasional behind-the-scenes from the garage.</p>
+      </div>
+      <form class="signup-form" id="signupForm" novalidate>
+        <label for="emailInput" class="visually-hidden">Email address</label>
+        <input id="emailInput" type="email" placeholder="your@email.com" autocomplete="email" required />
+        <button type="submit" class="btn btn-primary">Notify me</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-mark.png" alt="Test Drive" />
+        <p>Pursue the test drive.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <p class="footer-h">Shop</p>
+          <a href="#product">Heavyweight Tee</a>
+          <a href="#drops">Drops</a>
+        </div>
+        <div>
+          <p class="footer-h">Company</p>
+          <a href="#mission">Mission</a>
+          <a href="#brand">Brand</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <p class="footer-h">Made in</p>
+          <p class="footer-meta">North Attleboro, MA<br/>Est. by Ben Sadler</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 Test Drive Workwear. All rights reserved.</p>
+      <p>Composite mark filed pending — Class 25 (clothing).</p>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# Intermediate PDF extraction artifacts
+assets/page-renders/
+assets/pdf-images/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local server scaffolding
+_cap.html
+_diag.html
